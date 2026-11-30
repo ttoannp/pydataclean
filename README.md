@@ -23,15 +23,19 @@ print(clean_df)
 ```
 
 ## 📦 Cài đặt
+
 ```bash
 pip install pydataclean
 ```
 
 ## 📚 Tài liệu chi tiết
-Đọc tài liệu đầy đủ tại: https://ttoannp.github.io/pydataclean/
+
+Đọc tài liệu đầy đủ tại: <https://ttoannp.github.io/pydataclean/>
 
 ## 🤝 Đóng góp
-Vui lòng đọc CONTRIBUTING.md trước khi gửi Pull Request.
+
+Vui lòng đọc [CONTRIBUTING.md](CONTRIBUTING.md) trước khi gửi Pull Request.
 
 ## 📜 Giấy phép
+
 Dự án được phát hành theo giấy phép MIT License.
