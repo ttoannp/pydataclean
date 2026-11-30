@@ -1,2 +1,3 @@
 # AutoCleaner API Reference
+
 Mô tả chi tiết các class, method, tham số và giá trị trả về...

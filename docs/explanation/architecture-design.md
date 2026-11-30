@@ -1,2 +1,3 @@
 # Kiến trúc & Thiết kế thuật toán
+
 Giải thích lý do thiết kế và cơ chế hoạt động bên dưới...
